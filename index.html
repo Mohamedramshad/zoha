@@ -10,6 +10,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <style>
+    .promise-image { position: relative; overflow: hidden; }
+    .promise-car-image { display: block; width: 100%; height: 100%; min-height: 520px; object-fit: cover; object-position: center; }
+    .promise-image-overlay { position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.62), transparent 58%); pointer-events: none; }
+    .promise-car-label { position: absolute; left: 36px; bottom: 36px; z-index: 2; color: #fff; }
+    .promise-car-label span { display: block; font-size: 11px; letter-spacing: 3px; font-weight: 600; }
+    .promise-car-label h3 { margin: 10px 0 0; font-family: 'Oswald', sans-serif; font-size: 30px; line-height: 1.1; }
+    @media (max-width: 768px) {
+      .promise-car-image { min-height: 380px; height: 380px; }
+      .promise-car-label { left: 24px; bottom: 24px; }
+    }
+  </style>
+
 </head>
 <body>
   <div class="topline"><span>BAHRAIN</span><span class="topline-dot"></span><span>PREMIUM GCC TRANSPORTATION</span><span class="topline-right">CALL US <a href="tel:+97333094308">+973 3309 4308</a></span></div>
@@ -101,13 +114,13 @@
 
     <section class="destinations section-pad" id="destinations">
       <div class="section-kicker reveal">04 / WHERE WE TAKE YOU</div>
-      <div class="destinations-head reveal"><h2 class="display-title">POPULAR GCC<br><span class="red-text">CROSS-BORDER</span><br>ROUTES.</h2><p>Plan a private journey between GCC cities. Popular routes include Dammam, Saudi Arabia, Bahrain, Kuwait, Dubai and Muscat. Contact us to confirm your route and availability.</p></div>
+      <div class="destinations-head reveal"><h2 class="display-title">POPULAR GCC<br><span class="red-text">CROSS-BORDER</span><br>ROUTES.</h2><p>Plan a private journey between GCC destinations. Popular routes include Saudi Arabia, Bahrain, Kuwait, Dubai, Muscat and Qatar. Contact us to confirm your route and availability.</p></div>
       <div class="destination-list">
         <div class="destination-item reveal"><span class="destination-index">01</span><span class="destination-name">SAUDI ARABIA ↔ BAHRAIN</span><span class="destination-tag">PRIVATE GCC TRANSFER</span><span class="destination-arrow">↗</span></div>
         <div class="destination-item reveal"><span class="destination-index">02</span><span class="destination-name">SAUDI ARABIA ↔ KUWAIT</span><span class="destination-tag">CROSS-BORDER TRAVEL</span><span class="destination-arrow">↗</span></div>
         <div class="destination-item reveal"><span class="destination-index">03</span><span class="destination-name">SAUDI ARABIA ↔ DUBAI</span><span class="destination-tag">PRIVATE CITY-TO-CITY RIDE</span><span class="destination-arrow">↗</span></div>
         <div class="destination-item reveal"><span class="destination-index">04</span><span class="destination-name">SAUDI ARABIA ↔ MUSCAT</span><span class="destination-tag">DOOR-TO-DOOR SERVICE</span><span class="destination-arrow">↗</span></div>
-        <div class="destination-item reveal"><span class="destination-index">05</span><span class="destination-name">SAUDI ARABIA ↔ QATAR</span><span class="destination-tag">ASK ABOUT YOUR ROUTE</span><span class="destination-arrow">↗</span></div>
+        <div class="destination-item reveal"><span class="destination-index">05</span><span class="destination-name">BAHRAIN ↔ QATAR</span><span class="destination-tag">ASK ABOUT YOUR ROUTE</span><span class="destination-arrow">↗</span></div>
       </div>
     </section>
 
@@ -196,7 +209,20 @@
     </section>
 
     <section class="promise">
-      <div class="promise-image"></div><div class="promise-content reveal"><div class="section-kicker">05 / THE ZOHA PROMISE</div><h2 class="display-title">THE DETAILS<br>MAKE THE<br><span class="red-text">DIFFERENCE.</span></h2><div class="promise-points"><div><span>01</span><p><b>SAFE & RELIABLE</b><small>Comfortable, spacious vehicles for family and business journeys.</small></p></div><div><span>02</span><p><b>ON-TIME SERVICE</b><small>Planned pick-up and drop-off to help keep your journey on schedule.</small></p></div><div><span>03</span><p><b>PROFESSIONAL DRIVERS</b><small>Experienced, professional drivers for cross-border travel.</small></p></div></div></div>
+      <div class="promise-image">
+        <img src="https://q6.itc.cn/images01/20241007/8f3872a59c554e18bb7d7b2dfbb974ee.jpeg" alt="Premium 7-seater Ford Expedition" class="promise-car-image">
+        <div class="promise-image-overlay"></div>
+        <div class="promise-car-label"><span>ZOHA TOURS</span><h3>7-SEATER<br>PREMIUM COMFORT.</h3></div>
+      </div>
+      <div class="promise-content reveal">
+        <div class="section-kicker">05 / THE ZOHA PROMISE</div>
+        <h2 class="display-title">THE DETAILS<br>MAKE THE<br><span class="red-text">DIFFERENCE.</span></h2>
+        <div class="promise-points">
+          <div><span>01</span><p><b>SAFE & RELIABLE</b><small>Comfortable, spacious vehicles for family and business journeys.</small></p></div>
+          <div><span>02</span><p><b>ON-TIME SERVICE</b><small>Planned pick-up and drop-off to help keep your journey on schedule.</small></p></div>
+          <div><span>03</span><p><b>PROFESSIONAL DRIVERS</b><small>Experienced, professional drivers for cross-border travel.</small></p></div>
+        </div>
+      </div>
     </section>
 
     <section class="booking section-pad" id="booking">
