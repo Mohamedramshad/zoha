@@ -228,14 +228,28 @@
     <section class="booking section-pad" id="booking">
       <div class="booking-copy reveal"><div class="section-kicker">07 / START YOUR JOURNEY</div><h2 class="display-title">LET'S GET<br>YOU <span class="red-text">THERE.</span></h2><p>Planning a Bahrain–Saudi road trip or a private transfer to another GCC destination? Share your travel details and we'll prepare your enquiry in WhatsApp. Our team can confirm vehicle availability, pricing and arrangements.</p><div class="booking-contact"><span>DIRECT LINE</span><a href="tel:+97333094308">+973 3309 4308 ↗</a></div></div>
       <form class="booking-form reveal" id="bookingForm">
-        <div class="form-heading"><span>BOOKING ENQUIRY</span><span>01 — 06</span></div>
-        <label>Your name<input type="text" name="name" placeholder="Enter your name" required></label>
-        <div class="form-row"><label>Pick-up location<input type="text" name="pickup" placeholder="e.g. Manama, Bahrain" required></label><label>Destination<input type="text" name="destination" placeholder="Where to?" required></label></div>
-        <div class="form-row"><label>Travel date<input type="date" name="date" required></label><label>Passengers<select name="passengers"><option>1</option><option>2</option><option>3</option><option>4</option><option>5+</option></select></label></div>
-        <label>Service type<select name="service"><option>Chauffeur service</option><option>Airport transfer</option><option>GCC / intercity travel</option><option>Corporate transport</option><option>Other</option></select></label>
-        <label>Additional details <span class="optional">(optional)</span><textarea name="details" rows="3" placeholder="Route, preferred vehicle, luggage, family/group requirements..."></textarea></label>
-        <button class="button button-red submit-button" type="submit">SEND ENQUIRY ON WHATSAPP <span>↗</span></button>
-        <p class="form-disclaimer">This opens WhatsApp with your enquiry details. Your booking is confirmed only after our team responds.</p>
+        <div class="form-heading"><span>BOOKING ENQUIRY</span><span>01 — 08</span></div>
+        <label>Passenger name<input type="text" name="name" placeholder="Enter your full name" required></label>
+        <label>Contact number<input type="tel" name="phone" placeholder="Include country code, e.g. +973..." required></label>
+        <div class="form-row">
+          <label>Journey type<select name="journeyType" required><option value="One Way Transfer">One Way Transfer</option><option value="Return Transfer">Return Transfer</option></select></label>
+          <label>Vehicle preference<select name="vehicle" required><option value="Sedan">Sedan</option><option value="SUV">SUV</option><option value="7-Seater">7-Seater</option><option value="16-Seater Minibus">16-Seater Minibus</option><option value="48-Seater Coach">48-Seater Coach</option><option value="No preference">No preference</option></select></label>
+        </div>
+        <div class="form-row">
+          <label>Travel date<input type="date" name="date" required></label>
+          <label>Pickup time<input type="time" name="time" required></label>
+        </div>
+        <div class="form-row">
+          <label>Pickup location<input type="text" name="pickup" placeholder="e.g. Bahrain Airport" required></label>
+          <label>Drop-off location<input type="text" name="destination" placeholder="Enter destination" required></label>
+        </div>
+        <div class="form-row">
+          <label>Number of passengers<select name="passengers" required><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8+</option></select></label>
+          <label>Luggage<input type="text" name="luggage" placeholder="e.g. 1 check-in + 1 carry-on"></label>
+        </div>
+        <label>Additional requirements <span class="optional">(optional)</span><textarea name="details" rows="3" placeholder="Any special requests or journey details..."></textarea></label>
+        <button class="button button-red submit-button" type="submit">SEND BOOKING REQUEST ON WHATSAPP <span>↗</span></button>
+        <p class="form-disclaimer">Your request will open in WhatsApp. Your booking is pending until our team confirms availability and arrangements.</p>
       </form>
     </section>
   </main>
