@@ -33,16 +33,58 @@ bookingForm?.addEventListener('submit', event => {
   if (!bookingForm.reportValidity()) return;
 
   const data = new FormData(bookingForm);
+  const value = key => String(data.get(key) || '').trim();
+  const dateValue = value('date');
+  const formattedDate = dateValue ? dateValue.split('-').reverse().join('/') : '';
+  const timeValue = value('time');
+  const formattedTime = timeValue ? new Date(`2000-01-01T${timeValue}`).toLocaleTimeString('en-US', {hour:'2-digit', minute:'2-digit'}) : '';
+
   const message = [
-    'Hello Zoha Tours, I would like to make a booking enquiry.',
+    '🚘 ZOHA TOURS',
+    'LUXURY GCC PRIVATE TRAVEL',
+    '✨ Your Journey. Our Priority.',
     '',
-    `Name: ${data.get('name')}`,
-    `Pick-up: ${data.get('pickup')}`,
-    `Destination: ${data.get('destination')}`,
-    `Travel date: ${data.get('date')}`,
-    `Passengers: ${data.get('passengers')}`,
-    `Service: ${data.get('service')}`,
-    data.get('details') ? `Additional details: ${data.get('details')}` : ''
+    '━━━━━━━━━━━━━━━━━━',
+    '✅ BOOKING REQUEST RECEIVED',
+    '━━━━━━━━━━━━━━━━━━',
+    '',
+    `Dear ${value('name')},`,
+    '',
+    'Thank you for choosing ZOHA TOURS. We have received your travel enquiry and look forward to arranging a comfortable journey for you.',
+    '',
+    '📅 TRAVEL DETAILS',
+    '━━━━━━━━━━━━━━━━━━',
+    `🚘 Journey Type: ${value('journeyType')}`,
+    `📅 Journey Date: ${formattedDate}`,
+    `🕒 Pickup Time: ${formattedTime}`,
+    '',
+    '📍 YOUR JOURNEY',
+    '━━━━━━━━━━━━━━━━━━',
+    `📍 Pickup Location: ${value('pickup')}`,
+    `🏁 Drop-off Location: ${value('destination')}`,
+    '',
+    '👤 PASSENGER DETAILS',
+    '━━━━━━━━━━━━━━━━━━',
+    `👤 Passenger Name: ${value('name')}`,
+    `📞 Contact Number: ${value('phone')}`,
+    `👥 Number of Passengers: ${value('passengers')}`,
+    `🧳 Luggage: ${value('luggage') || 'Not specified'}`,
+    `🚙 Vehicle Type: ${value('vehicle')}`,
+    value('details') ? `📝 Additional Requirements: ${value('details')}` : '',
+    '',
+    '━━━━━━━━━━━━━━━━━━',
+    '⏳ RESERVATION STATUS',
+    'REQUEST RECEIVED – PENDING CONFIRMATION',
+    '',
+    'Our team will contact you to confirm vehicle availability, pricing and journey arrangements.',
+    '',
+    'Thank you for choosing ZOHA TOURS.',
+    '',
+    '🌐 Website: https://www.zohalimo.com/',
+    '📸 Instagram: https://www.instagram.com/zohalimobh',
+    '',
+    '🚘 ZOHA TOURS',
+    'Your Journey. Our Priority.'
   ].filter(Boolean).join('\n');
 
   window.open(`https://wa.me/97333094308?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
